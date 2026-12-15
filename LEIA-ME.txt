@@ -1,0 +1,13 @@
+RM GESTÃO 0.7 — CONFIGURAÇÃO
+
+1) Abra firebase-config.js e cole a configuração do aplicativo Web RM Gestão.
+2) No Firebase, confirme Authentication por e-mail/senha e Firestore ativos.
+3) Publique firestore.rules nas regras do Firestore.
+4) Não precisa ativar Storage: as fotos dos aparelhos ficam somente no dispositivo.
+5) Hospede pelo Firebase Hosting após testar contas independentes, sincronização e backup.
+
+IMPORTANTE:
+- Não compartilhe senhas nem chaves privadas.
+- Não substitua a versão 0.6 original.
+- Exporte e valide um backup antes de qualquer migração.
+- Fotos locais não são sincronizadas entre dispositivos; são incluídas no backup exportado.
